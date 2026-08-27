@@ -1,4 +1,8 @@
+
+
 # APITable-LLMs-Agent-Experiments
+
+The APITable toolkit examples expect the `APITABLE_API_TOKEN` environment variable to be set.
 
 1. See [APITable Langchain Toolkit](apitable_langchain_toolkit.ipynb).
 2. See [APITable with OpenAI Function API](apitable_openai_function.ipynb).
